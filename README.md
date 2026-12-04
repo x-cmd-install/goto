@@ -47,12 +47,12 @@ Total: **12,394** lines of code across **142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 5 | 2 | 2 | 3 | 15 |
-| last60d | 2026-10-03 | 2 | 7 | 2 | 3 | 4 | 16 |
-| 90d | 2026-09-03 | 2 | 8 | 2 | 4 | 4 | 19 |
-| last180d | 2026-06-05 | 3 | 10 | 2 | 5 | 5 | 20 |
-| 360d | 2025-12-07 | 5 | 18 | 2 | 13 | 5 | 47 |
-| last720d | 2024-12-12 | 11 | 39 | 2 | 31 | 9 | 100 |
+| 30d | 2026-11-04 | 2 | 5 | 2 | 2 | 3 | 15 |
+| last60d | 2026-10-05 | 2 | 7 | 2 | 2 | 4 | 16 |
+| 90d | 2026-09-05 | 2 | 8 | 2 | 4 | 4 | 19 |
+| last180d | 2026-06-07 | 3 | 10 | 2 | 5 | 5 | 20 |
+| 360d | 2025-12-09 | 5 | 18 | 2 | 13 | 5 | 47 |
+| last720d | 2024-12-14 | 11 | 39 | 2 | 31 | 9 | 100 |
 
 ## Release assets
 
@@ -70,6 +70,15 @@ Total: **12,394** lines of code across **142** files in the top 5 languages.
 | [goto_1.7.1_windows_amd64.zip](https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_amd64.zip) | 3.8 MiB | `native/win/x64` |
 | [goto_1.7.1_windows_arm64.zip](https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_arm64.zip) | 3.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/goto). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.0.0` | ✅ latest |
+| Nix unstable | `2.1.0-unstable-2020-11-15` | ignored |
+
 ## Improve this data
 
 Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `goto` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +88,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:39:35Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:28:17Z._
