@@ -37,7 +37,7 @@ x install goto
 
 ## 流行度
 
-- **Star**: 535 · **Fork**: 35 · **开放 issue**: 78 · **贡献者**: 7
+- **Star**: 537 · **Fork**: 35 · **开放 issue**: 78 · **贡献者**: 7
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install goto
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 5 | 2 | 2 | 3 | 15 |
-| last60d | 2026-10-05 | 2 | 7 | 2 | 2 | 4 | 16 |
-| 90d | 2026-09-05 | 2 | 8 | 2 | 4 | 4 | 19 |
-| last180d | 2026-06-07 | 3 | 10 | 2 | 5 | 5 | 20 |
-| 360d | 2025-12-09 | 5 | 18 | 2 | 13 | 5 | 47 |
-| last720d | 2024-12-14 | 11 | 39 | 2 | 31 | 9 | 100 |
+| 30d | 2026-11-05 | 2 | 5 | 2 | 2 | 3 | 15 |
+| last60d | 2026-10-06 | 2 | 7 | 2 | 2 | 4 | 16 |
+| 90d | 2026-09-06 | 2 | 8 | 2 | 4 | 4 | 19 |
+| last180d | 2026-06-08 | 3 | 9 | 2 | 5 | 5 | 20 |
+| 360d | 2025-12-10 | 5 | 18 | 2 | 13 | 5 | 47 |
+| last720d | 2024-12-15 | 11 | 39 | 2 | 31 | 9 | 100 |
 
 ## Release 资产
 
@@ -70,15 +70,6 @@ x install goto
 | [goto_1.7.1_windows_amd64.zip](https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_amd64.zip) | 3.8 MiB | `native/win/x64` |
 | [goto_1.7.1_windows_arm64.zip](https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_arm64.zip) | 3.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/goto) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.0` | ✅ latest |
-| Nix unstable | `2.1.0-unstable-2020-11-15` | ignored |
-
 ## 改进这些数据
 
 goto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `goto` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +79,4 @@ goto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:28:17Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:10:29Z._
