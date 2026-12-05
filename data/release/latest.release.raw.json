@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3614446,
       "digest": "sha256:050830e57220a676e16cce164263443dbfe043fb0d605da1bf27e8487ba67421",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_darwin_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3837982,
       "digest": "sha256:9ade89bef7600d15e13c827100a6d40c7da04d1ca55741964dced95d78456f64",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_linux_amd64.tar.gz"
