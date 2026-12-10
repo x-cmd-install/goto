@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3837982,
       "digest": "sha256:9ade89bef7600d15e13c827100a6d40c7da04d1ca55741964dced95d78456f64",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_linux_amd64.tar.gz"
