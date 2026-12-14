@@ -41,18 +41,18 @@ Total: **12,394** lines of code across **142** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 80 · **Open PRs**: 2 · **Closed issues**: 68 · **Open issues**: 10 · **Commits**: 271
+- **Releases**: 22 · **Merged PRs**: 80 · **Open PRs**: 3 · **Closed issues**: 68 · **Open issues**: 10 · **Commits**: 271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 5 | 2 | 2 | 3 | 15 |
-| last60d | 2026-10-13 | 2 | 5 | 2 | 2 | 4 | 15 |
-| 90d | 2026-09-13 | 2 | 8 | 2 | 3 | 4 | 18 |
-| last180d | 2026-06-15 | 2 | 9 | 2 | 5 | 4 | 20 |
-| 360d | 2025-12-17 | 5 | 18 | 2 | 13 | 5 | 47 |
-| last720d | 2024-12-22 | 11 | 39 | 2 | 31 | 9 | 100 |
+| 30d | 2026-11-14 | 2 | 5 | 3 | 2 | 3 | 9 |
+| last60d | 2026-10-15 | 2 | 5 | 3 | 2 | 3 | 15 |
+| 90d | 2026-09-15 | 2 | 8 | 3 | 3 | 4 | 17 |
+| last180d | 2026-06-17 | 2 | 9 | 3 | 5 | 4 | 20 |
+| 360d | 2025-12-19 | 5 | 17 | 3 | 12 | 5 | 47 |
+| last720d | 2024-12-24 | 11 | 39 | 3 | 31 | 9 | 100 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:01Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:48:02Z._
