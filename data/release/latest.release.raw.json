@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3578533,
       "digest": "sha256:4291888bc2b697461a8d303c01925bcd5bcb0189829a8a2e40c59c6c26697aec",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T13:40:55Z",
       "updated_at": "2026-11-28T13:40:56Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto-1.7.1.aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3935915,
       "digest": "sha256:86187f550653b6c0dc9bb2f85612a0ad83c7980c02c12ec80b1430f29bd6e308",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-28T13:40:55Z",
       "updated_at": "2026-11-28T13:40:56Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto-1.7.1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3838578,
       "digest": "sha256:881b6965a304c120c23746e7d3f1be73145bb69d4e8ba5290d904667ffa861df",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-28T13:40:56Z",
       "updated_at": "2026-11-28T13:40:57Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3492204,
       "digest": "sha256:d16a28f62f44223312927c74470aaae8a04d1ee4703c4a601b1d3177d8a2651c",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-28T13:40:56Z",
       "updated_at": "2026-11-28T13:40:56Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_arm64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3876103,
       "digest": "sha256:c12490c580321ac1c09df8a53acd9ec3adf868024185b60ad5e300177b8e98fa",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_darwin_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3614446,
       "digest": "sha256:050830e57220a676e16cce164263443dbfe043fb0d605da1bf27e8487ba67421",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_darwin_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3837982,
       "digest": "sha256:9ade89bef7600d15e13c827100a6d40c7da04d1ca55741964dced95d78456f64",
-      "download_count": 45,
+      "download_count": 48,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3491655,
       "digest": "sha256:2775e2512e98a514e65423b53725d2890f2e9daae4299a6fafdfb458925ee870",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T13:40:54Z",
       "updated_at": "2026-11-28T13:40:55Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3983282,
       "digest": "sha256:e983e396dc80401fcf6349f77e4c0a0f1f2344e396ed3fbe4bfe4d701f25eff5",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-28T13:40:55Z",
       "updated_at": "2026-11-28T13:40:56Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3586196,
       "digest": "sha256:f44c3a6da39ba11e45ee50f1cfcc8e02ef3b4e797f6e1b7ace697350e823dc3d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T13:40:55Z",
       "updated_at": "2026-11-28T13:40:56Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.7.1/goto_1.7.1_windows_arm64.zip"
