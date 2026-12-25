@@ -14,12 +14,12 @@ x install goto
 
 ## Code insight
 
-Total: **12,394** lines of code across **142** files in the top 5 languages.
+Total: **15,560** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,534 | 1,414 | 2,026 | 90 |
-| Yaml | 490 | 0 | 1 | 47 |
+| Go | 14,585 | 2,368 | 2,791 | 105 |
+| Yaml | 605 | 0 | 1 | 58 |
 | Sh | 156 | 14 | 40 | 3 |
 | Makefile | 79 | 14 | 10 | 1 |
 | Svg | 69 | 0 | 0 | 1 |
@@ -32,27 +32,27 @@ Total: **12,394** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.7.1` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-24
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 537 · **Forks**: 35 · **Open issues**: 81 · **Contributors**: 7
+- **Stars**: 538 · **Forks**: 35 · **Open issues**: 81 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 80 · **Open PRs**: 3 · **Closed issues**: 68 · **Open issues**: 13 · **Commits**: 271
+- **Releases**: 22 · **Merged PRs**: 81 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 12 · **Commits**: 273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 3 | 2 | 2 | 4 | 2 |
-| last60d | 2026-10-25 | 2 | 5 | 3 | 2 | 6 | 15 |
-| 90d | 2026-09-25 | 2 | 7 | 3 | 3 | 7 | 17 |
-| last180d | 2026-06-27 | 2 | 9 | 3 | 5 | 7 | 20 |
-| 360d | 2025-12-29 | 5 | 17 | 3 | 12 | 8 | 47 |
-| last720d | 2025-01-03 | 11 | 39 | 3 | 31 | 12 | 100 |
+| 30d | 2026-11-25 | 1 | 2 | 0 | 0 | 3 | 4 |
+| last60d | 2026-10-26 | 2 | 6 | 2 | 2 | 6 | 17 |
+| 90d | 2026-09-26 | 2 | 8 | 2 | 4 | 6 | 19 |
+| last180d | 2026-06-28 | 2 | 10 | 2 | 6 | 6 | 22 |
+| 360d | 2025-12-30 | 5 | 18 | 2 | 13 | 7 | 49 |
+| last720d | 2025-01-04 | 11 | 40 | 2 | 32 | 11 | 102 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:26:03Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:30:16Z._
