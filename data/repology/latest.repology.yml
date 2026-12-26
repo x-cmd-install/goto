@@ -1,15 +1,3 @@
-- repo: aur
-  srcname: goto
-  binname: goto
-  visiblename: goto
-  version: 2.0.0
-  origversion: 2.0.0-2
-  status: newest
-  summary: Alias and navigate to directories with tab completion
-  maintainers:
-    - bmrips@aur
-  licenses:
-    - MIT
 - repo: altsisyphus
   srcname: goto
   binnames:
@@ -26,6 +14,18 @@
     - MIT
   categories:
     - Networking/Remote access
+- repo: aur
+  srcname: goto
+  binname: goto
+  visiblename: goto
+  version: 2.0.0
+  origversion: 2.0.0-2
+  status: newest
+  summary: Alias and navigate to directories with tab completion
+  maintainers:
+    - bmrips@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: goto-git
   binname: goto-git
@@ -130,3 +130,27 @@
     - MIT
   categories:
     - Development/Other
+- repo: vaur
+  srcname: goto
+  binname: goto
+  visiblename: goto
+  version: 2.0.0
+  origversion: 2.0.0-2
+  status: newest
+  summary: Alias and navigate to directories with tab completion
+  maintainers:
+    - bmrips@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: goto-git
+  binname: goto-git
+  visiblename: goto-git
+  version: 2.0.0.r12.b7fda54
+  origversion: 2.0.0.r12.b7fda54-2
+  status: rolling
+  summary: Alias and navigate to directories with tab completion
+  maintainers:
+    - bmrips@aur
+  licenses:
+    - MIT
