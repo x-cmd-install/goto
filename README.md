@@ -14,12 +14,12 @@ x install goto
 
 ## Code insight
 
-Total: **15,560** lines of code across **168** files in the top 5 languages.
+Total: **15,800** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,585 | 2,368 | 2,791 | 105 |
-| Yaml | 605 | 0 | 1 | 58 |
+| Go | 14,798 | 2,417 | 2,816 | 105 |
+| Yaml | 632 | 0 | 1 | 58 |
 | Sh | 156 | 14 | 40 | 3 |
 | Makefile | 79 | 14 | 10 | 1 |
 | Svg | 69 | 0 | 0 | 1 |
@@ -32,7 +32,7 @@ Total: **15,560** lines of code across **168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.7.1` (2026-11-28)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 11
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **15,560** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 81 · **Open PRs**: 3 · **Closed issues**: 69 · **Open issues**: 12 · **Commits**: 273
+- **Releases**: 22 · **Merged PRs**: 83 · **Open PRs**: 3 · **Closed issues**: 71 · **Open issues**: 10 · **Commits**: 275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 2 | 1 | 0 | 3 | 4 |
-| last60d | 2026-10-27 | 2 | 6 | 3 | 2 | 6 | 17 |
-| 90d | 2026-09-27 | 2 | 8 | 3 | 4 | 6 | 19 |
-| last180d | 2026-06-29 | 2 | 10 | 3 | 6 | 6 | 22 |
-| 360d | 2025-12-31 | 5 | 18 | 3 | 13 | 7 | 49 |
-| last720d | 2025-01-05 | 11 | 40 | 3 | 32 | 11 | 102 |
+| 30d | 2026-11-27 | 1 | 4 | 1 | 1 | 2 | 4 |
+| last60d | 2026-10-28 | 2 | 8 | 3 | 4 | 4 | 19 |
+| 90d | 2026-09-28 | 2 | 10 | 3 | 6 | 4 | 21 |
+| last180d | 2026-06-30 | 2 | 12 | 3 | 8 | 4 | 24 |
+| 360d | 2026-01-01 | 5 | 20 | 3 | 15 | 5 | 51 |
+| last720d | 2025-01-06 | 11 | 42 | 3 | 34 | 9 | 104 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:15:53Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:02:44Z._
