@@ -47,12 +47,12 @@ Total: **15,837** lines of code across **168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 4 | 0 | 2 | 2 | 10 |
-| last60d | 2026-10-30 | 3 | 9 | 2 | 5 | 4 | 25 |
-| 90d | 2026-09-30 | 3 | 11 | 2 | 7 | 4 | 27 |
-| last180d | 2026-07-02 | 3 | 13 | 2 | 9 | 4 | 30 |
-| 360d | 2026-01-03 | 6 | 21 | 2 | 16 | 5 | 57 |
-| last720d | 2025-01-08 | 12 | 43 | 2 | 35 | 9 | 110 |
+| 30d | 2026-11-30 | 1 | 4 | 0 | 2 | 2 | 10 |
+| last60d | 2026-10-31 | 3 | 9 | 2 | 5 | 4 | 25 |
+| 90d | 2026-10-01 | 3 | 11 | 2 | 7 | 4 | 27 |
+| last180d | 2026-07-03 | 3 | 13 | 2 | 9 | 4 | 30 |
+| 360d | 2026-01-04 | 6 | 21 | 2 | 16 | 5 | 57 |
+| last720d | 2025-01-09 | 12 | 43 | 2 | 35 | 9 | 110 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:26:37Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:52:04Z._
