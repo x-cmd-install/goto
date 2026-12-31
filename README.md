@@ -32,7 +32,7 @@ Total: **15,837** lines of code across **168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-12-27)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-30
 - **Assets in release**: 11
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **15,837** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 84 · **Open PRs**: 2 · **Closed issues**: 72 · **Open issues**: 10 · **Commits**: 281
+- **Releases**: 23 · **Merged PRs**: 84 · **Open PRs**: 2 · **Closed issues**: 72 · **Open issues**: 10 · **Commits**: 283
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 4 | 0 | 2 | 2 | 10 |
-| last60d | 2026-10-31 | 3 | 9 | 2 | 5 | 4 | 25 |
-| 90d | 2026-10-01 | 3 | 11 | 2 | 7 | 4 | 27 |
-| last180d | 2026-07-03 | 3 | 13 | 2 | 9 | 4 | 30 |
-| 360d | 2026-01-04 | 6 | 21 | 2 | 16 | 5 | 57 |
-| last720d | 2025-01-09 | 12 | 43 | 2 | 35 | 9 | 110 |
+| 30d | 2026-12-01 | 1 | 4 | 0 | 2 | 2 | 12 |
+| last60d | 2026-11-01 | 3 | 9 | 2 | 5 | 4 | 27 |
+| 90d | 2026-10-02 | 3 | 11 | 2 | 7 | 4 | 29 |
+| last180d | 2026-07-04 | 3 | 13 | 2 | 9 | 4 | 32 |
+| 360d | 2026-01-05 | 6 | 21 | 2 | 16 | 5 | 59 |
+| last720d | 2025-01-10 | 12 | 43 | 2 | 35 | 9 | 112 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for goto lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:52:04Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:52:52Z._
