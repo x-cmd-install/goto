@@ -1,11 +1,38 @@
+- repo: nix_stable_25_05
+  srcname: goto
+  visiblename: goto
+  version: 2.1.0-unstable-2020-11-15
+  origversion: null
+  status: ignored
+  summary: Alias and navigate to directories with tab completion
+  maintainers:
+    - benedikt.rips@gmail.com
+  licenses:
+    - MIT
+- repo: alt_p11
+  srcname: goto
+  binnames:
+    - goto
+    - goto-debuginfo
+  visiblename: goto
+  version: 1.8.0
+  origversion: 1.8.0-alt1
+  status: outdated
+  summary: goto is console SSH client application
+  maintainers:
+    - zerospirit@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Networking/Remote access
 - repo: altsisyphus
   srcname: goto
   binnames:
     - goto
     - goto-debuginfo
   visiblename: goto
-  version: 1.7.1
-  origversion: 1.7.1-alt1
+  version: 1.8.0
+  origversion: 1.8.0-alt1
   status: outdated
   summary: goto is console SSH client application
   maintainers:
@@ -59,17 +86,6 @@
     - MIT
   categories:
     - net
-- repo: nix_stable_25_05
-  srcname: goto
-  visiblename: goto
-  version: 2.1.0-unstable-2020-11-15
-  origversion: null
-  status: ignored
-  summary: Alias and navigate to directories with tab completion
-  maintainers:
-    - benedikt.rips@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: goto
   visiblename: goto
