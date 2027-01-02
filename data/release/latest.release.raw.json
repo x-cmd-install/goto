@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3913694,
       "digest": "sha256:8b482b0fe40f88db695b7adc6033c0b924add5cc4be2960114e6812ed7d5b428",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-27T14:57:21Z",
       "updated_at": "2026-12-27T14:57:23Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.8.0/goto_1.8.0_darwin_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3869494,
       "digest": "sha256:41d7be793be13bbe3bb546353fb5716e9691ee62849e92fa2cd38f18e0843d73",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-27T14:57:20Z",
       "updated_at": "2026-12-27T14:57:26Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.8.0/goto_1.8.0_linux_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4023012,
       "digest": "sha256:a8092a94b68013865f14c00e2d249a394c95f49927a4a859361c659354440dd6",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-27T14:57:20Z",
       "updated_at": "2026-12-27T14:57:20Z",
       "browser_download_url": "https://github.com/grafviktor/goto/releases/download/v1.8.0/goto_1.8.0_windows_amd64.zip"
